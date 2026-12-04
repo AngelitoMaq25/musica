@@ -75,7 +75,7 @@ function App() {
         setAudioError('Navegador no soporta HLS.');
       }
     } else {
-      // Para tus archivos MP3 locales
+      // Para tus archivos MP3 locales (Cumbia, Navidad, Baladas)
       audio.src = src;
     }
 

@@ -4,6 +4,7 @@ export const categories = [
   { id: 'all', name: 'Todas' },
   { id: 'cumbia', name: 'Cumbia Peruana' },
   { id: 'navidad', name: 'Navidad' },
+  { id: 'baladas', name: 'Baladas' },
 ];
 
 export const songs = [
@@ -1269,6 +1270,1510 @@ export const songs = [
     artist: "Varios Artistas",
     category: "navidad",
     src: "/music/navidad/Vive Tu Vida.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 159,
+    title: "'Tu Sonrisa'  -  Pamela",
+    artist: "'Tu Sonrisa'",
+    category: "baladas",
+    src: "/music/baladas/'Tu Sonrisa' - Pamela.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 160,
+    title: "Alejandro Fernández  -  Me Dedique A Perderte (Video Oficial)",
+    artist: "Alejandro Fernández",
+    category: "baladas",
+    src: "/music/baladas/Alejandro Fernández - Me Dedique A Perderte (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 161,
+    title: "Alejandro Sanz  -  Cuando Nadie Me Ve (Official Music Video)",
+    artist: "Alejandro Sanz",
+    category: "baladas",
+    src: "/music/baladas/Alejandro Sanz - Cuando Nadie Me Ve (Official Music Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 162,
+    title: "Alejandro Sanz  -  El Alma Al Aire (videoclip oficial)",
+    artist: "Alejandro Sanz",
+    category: "baladas",
+    src: "/music/baladas/Alejandro Sanz - El Alma Al Aire (videoclip oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 163,
+    title: "Alejandro Sanz  -  Una Noche con The Corrs (videoclip)",
+    artist: "Alejandro Sanz",
+    category: "baladas",
+    src: "/music/baladas/Alejandro Sanz - Una Noche con The Corrs (videoclip).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 164,
+    title: "Aleks Syntek  -  Bendito Tu Corazón",
+    artist: "Aleks Syntek",
+    category: "baladas",
+    src: "/music/baladas/Aleks Syntek - Bendito Tu Corazón.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 165,
+    title: "Aleks Syntek  -  Duele El Amor ft. Ana Torroja",
+    artist: "Aleks Syntek",
+    category: "baladas",
+    src: "/music/baladas/Aleks Syntek - Duele El Amor ft. Ana Torroja.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 166,
+    title: "Aleks Syntek  -  Intocable",
+    artist: "Aleks Syntek",
+    category: "baladas",
+    src: "/music/baladas/Aleks Syntek - Intocable.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 167,
+    title: "Aleks Syntek  -  Te Soñe",
+    artist: "Aleks Syntek",
+    category: "baladas",
+    src: "/music/baladas/Aleks Syntek - Te Soñe.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 168,
+    title: "Alex Ubago  -  A Gritos de Esperanza (videoclip)",
+    artist: "Alex Ubago",
+    category: "baladas",
+    src: "/music/baladas/Alex Ubago - A Gritos de Esperanza (videoclip).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 169,
+    title: "Alex Ubago  -  Aunque no te pueda ver (video clip)",
+    artist: "Alex Ubago",
+    category: "baladas",
+    src: "/music/baladas/Alex Ubago - Aunque no te pueda ver (video clip).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 170,
+    title: "Alex Ubago  -  Sin miedo a nada (Videoclip Oficial)",
+    artist: "Alex Ubago",
+    category: "baladas",
+    src: "/music/baladas/Alex Ubago - Sin miedo a nada (Videoclip Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 171,
+    title: "Alexandre Pires  -  Es por Amor (Video)",
+    artist: "Alexandre Pires",
+    category: "baladas",
+    src: "/music/baladas/Alexandre Pires - Es por Amor (Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 172,
+    title: "Amaral  -  Sin ti no soy nada (Videoclip Oficial)",
+    artist: "Amaral",
+    category: "baladas",
+    src: "/music/baladas/Amaral - Sin ti no soy nada (Videoclip Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 173,
+    title: "Amaral  -  Te necesito (Videoclip Oficial)",
+    artist: "Amaral",
+    category: "baladas",
+    src: "/music/baladas/Amaral - Te necesito (Videoclip Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 174,
+    title: "Amaury Gutierrez  -  Dime Corazón",
+    artist: "Amaury Gutierrez",
+    category: "baladas",
+    src: "/music/baladas/Amaury Gutierrez - Dime Corazón.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 175,
+    title: "Ana Torroja y Miguel Bose, Corazones, Festival de Viña 2001",
+    artist: "Varios Artistas",
+    category: "baladas",
+    src: "/music/baladas/Ana Torroja y Miguel Bose, Corazones, Festival de Viña 2001.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 176,
+    title: "Anasol  -  Sentimiento",
+    artist: "Anasol",
+    category: "baladas",
+    src: "/music/baladas/Anasol - Sentimiento.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 177,
+    title: "Andres Cabas  -  Tu Boca",
+    artist: "Andres Cabas",
+    category: "baladas",
+    src: "/music/baladas/Andres Cabas - Tu Boca.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 178,
+    title: "Andrés de León  -  Y llegaste Tú (Ft. Sin Bandera)",
+    artist: "Andrés de León",
+    category: "baladas",
+    src: "/music/baladas/Andrés de León - Y llegaste Tú (Ft. Sin Bandera).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 179,
+    title: "Andy & Lucas  -  Son De Amores (Video Oficial)",
+    artist: "Andy & Lucas",
+    category: "baladas",
+    src: "/music/baladas/Andy & Lucas - Son De Amores (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 180,
+    title: "Andy & Lucas  -  Tanto La Queria (Videoclip)",
+    artist: "Andy & Lucas",
+    category: "baladas",
+    src: "/music/baladas/Andy & Lucas - Tanto La Queria (Videoclip).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 181,
+    title: "Angel Belinda (Video Oficial)",
+    artist: "Varios Artistas",
+    category: "baladas",
+    src: "/music/baladas/Angel Belinda (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 182,
+    title: "Attaque 77  -  Arrancacorazones",
+    artist: "Attaque 77",
+    category: "baladas",
+    src: "/music/baladas/Attaque 77 - Arrancacorazones.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 183,
+    title: "Aventura  -  Ella y Yo (ft. Don Omar)",
+    artist: "Aventura",
+    category: "baladas",
+    src: "/music/baladas/Aventura - Ella y Yo (ft. Don Omar).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 184,
+    title: "Aventura  -  Obsesión (ft. Judy Santos)",
+    artist: "Aventura",
+    category: "baladas",
+    src: "/music/baladas/Aventura - Obsesión (ft. Judy Santos).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 185,
+    title: "Axel  -  Amo (Official Video)",
+    artist: "Axel",
+    category: "baladas",
+    src: "/music/baladas/Axel - Amo (Official Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 186,
+    title: "Axel  -  Tu Amor Por Siempre",
+    artist: "Axel",
+    category: "baladas",
+    src: "/music/baladas/Axel - Tu Amor Por Siempre.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 187,
+    title: "Bacilos  -  Tabaco y Chanel (Official Music Video)",
+    artist: "Bacilos",
+    category: "baladas",
+    src: "/music/baladas/Bacilos - Tabaco y Chanel (Official Music Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 188,
+    title: "Banda Sinaloense El Recodo De Cruz Lizarraga  -  Me Gusta Todo De Ti",
+    artist: "Banda Sinaloense El Recodo De Cruz Lizarraga",
+    category: "baladas",
+    src: "/music/baladas/Banda Sinaloense El Recodo De Cruz Lizarraga - Me Gusta Todo De Ti.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 189,
+    title: "Belanova  -  Por Ti",
+    artist: "Belanova",
+    category: "baladas",
+    src: "/music/baladas/Belanova - Por Ti.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 190,
+    title: "Belanova  -  Tus Ojos",
+    artist: "Belanova",
+    category: "baladas",
+    src: "/music/baladas/Belanova - Tus Ojos.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 191,
+    title: "Belinda  -  Luz Sin Gravedad",
+    artist: "Belinda",
+    category: "baladas",
+    src: "/music/baladas/Belinda - Luz Sin Gravedad.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 192,
+    title: "Benny  -  Cielo 2002  (Video Oficial)",
+    artist: "Benny",
+    category: "baladas",
+    src: "/music/baladas/Benny - Cielo 2002  (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 193,
+    title: "Benny  -  Si puedo volverte a ver (Video Oficial)",
+    artist: "Benny",
+    category: "baladas",
+    src: "/music/baladas/Benny - Si puedo volverte a ver (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 194,
+    title: "Bustamante ＂Dos Hombres y Un Destino＂",
+    artist: "Varios Artistas",
+    category: "baladas",
+    src: "/music/baladas/Bustamante ＂Dos Hombres y Un Destino＂.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 195,
+    title: "Café Tacvba  -  Eres (Video Oficial)",
+    artist: "Café Tacvba",
+    category: "baladas",
+    src: "/music/baladas/Café Tacvba - Eres (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 196,
+    title: "Camila  -  Coleccionista De Canciones (Official Video)",
+    artist: "Camila",
+    category: "baladas",
+    src: "/music/baladas/Camila - Coleccionista De Canciones (Official Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 197,
+    title: "Camila  -  Mientes (Video)",
+    artist: "Camila",
+    category: "baladas",
+    src: "/music/baladas/Camila - Mientes (Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 198,
+    title: "Camila  -  Todo Cambio (Official Video)",
+    artist: "Camila",
+    category: "baladas",
+    src: "/music/baladas/Camila - Todo Cambio (Official Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 199,
+    title: "Carlos Baute  -  Colgando en tus manos (con Marta Sanchez)",
+    artist: "Carlos Baute",
+    category: "baladas",
+    src: "/music/baladas/Carlos Baute - Colgando en tus manos (con Marta Sanchez).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 200,
+    title: "Carlos Baute  -  Te regalo (Videoclip)",
+    artist: "Carlos Baute",
+    category: "baladas",
+    src: "/music/baladas/Carlos Baute - Te regalo (Videoclip).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 201,
+    title: "Carlos Vives  -  Déjame Entrar (Oficial) (2001)",
+    artist: "Carlos Vives",
+    category: "baladas",
+    src: "/music/baladas/Carlos Vives - Déjame Entrar (Oficial) (2001).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 202,
+    title: "Chayanne  -  Y Tú Te Vas",
+    artist: "Chayanne",
+    category: "baladas",
+    src: "/music/baladas/Chayanne - Y Tú Te Vas.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 203,
+    title: "Chayanne  -  Yo Te Amo (Official Video)",
+    artist: "Chayanne",
+    category: "baladas",
+    src: "/music/baladas/Chayanne - Yo Te Amo (Official Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 204,
+    title: "Chenoa  -  Rutinas",
+    artist: "Chenoa",
+    category: "baladas",
+    src: "/music/baladas/Chenoa - Rutinas.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 205,
+    title: "Chetes  -  Querer",
+    artist: "Chetes",
+    category: "baladas",
+    src: "/music/baladas/Chetes - Querer.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 206,
+    title: "Christina Aguilera  -  Pero Me Acuerdo De Tí (Video Oficial)",
+    artist: "Christina Aguilera",
+    category: "baladas",
+    src: "/music/baladas/Christina Aguilera - Pero Me Acuerdo De Tí (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 207,
+    title: "Cristian Castro  -  Azul",
+    artist: "Cristian Castro",
+    category: "baladas",
+    src: "/music/baladas/Cristian Castro - Azul.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 208,
+    title: "Cristian Castro  -  Yo Quería",
+    artist: "Cristian Castro",
+    category: "baladas",
+    src: "/music/baladas/Cristian Castro - Yo Quería.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 209,
+    title: "David Bisbal  -  Esclavo De Sus Besos",
+    artist: "David Bisbal",
+    category: "baladas",
+    src: "/music/baladas/David Bisbal - Esclavo De Sus Besos.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 210,
+    title: "David Cavazos  -  Bruja Hada (Video Oficial)",
+    artist: "David Cavazos",
+    category: "baladas",
+    src: "/music/baladas/David Cavazos - Bruja Hada (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 211,
+    title: "David Demaria  -  Barcos de Papel (Official Music Video)",
+    artist: "David Demaria",
+    category: "baladas",
+    src: "/music/baladas/David Demaria - Barcos de Papel (Official Music Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 212,
+    title: "David DeMaria  -  Precisamente Ahora (Official Music Video)",
+    artist: "David DeMaria",
+    category: "baladas",
+    src: "/music/baladas/David DeMaria - Precisamente Ahora (Official Music Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 213,
+    title: "Divididos  -  Par Mil (Official Video)",
+    artist: "Divididos",
+    category: "baladas",
+    src: "/music/baladas/Divididos - Par Mil (Official Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 214,
+    title: "Dyland & Lenny  -  Nadie Te Amará Como Yo",
+    artist: "Dyland & Lenny",
+    category: "baladas",
+    src: "/music/baladas/Dyland & Lenny - Nadie Te Amará Como Yo.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 215,
+    title: "El Amor De Mi Vida, Grupo Galé  -  Video Oficial",
+    artist: "El Amor De Mi Vida, Grupo Galé",
+    category: "baladas",
+    src: "/music/baladas/El Amor De Mi Vida, Grupo Galé - Video Oficial.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 216,
+    title: "Enrique Iglesias  -  Dímelo",
+    artist: "Enrique Iglesias",
+    category: "baladas",
+    src: "/music/baladas/Enrique Iglesias - Dímelo.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 217,
+    title: "Fonseca  -  Te Mando Flores",
+    artist: "Fonseca",
+    category: "baladas",
+    src: "/music/baladas/Fonseca - Te Mando Flores.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 218,
+    title: "Franco de Vita  -  Tú De Que Vas (Video Oficial)",
+    artist: "Franco de Vita",
+    category: "baladas",
+    src: "/music/baladas/Franco de Vita - Tú De Que Vas (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 219,
+    title: "Gian Marco  -  Lamento",
+    artist: "Gian Marco",
+    category: "baladas",
+    src: "/music/baladas/Gian Marco - Lamento.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 220,
+    title: "Gian Marco  -  No Te Avisa  -  VideoClip",
+    artist: "Gian Marco",
+    category: "baladas",
+    src: "/music/baladas/Gian Marco - No Te Avisa - VideoClip.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 221,
+    title: "Gian Marco  -  Se Me Olvidó",
+    artist: "Gian Marco",
+    category: "baladas",
+    src: "/music/baladas/Gian Marco - Se Me Olvidó.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 222,
+    title: "Gian Marco  -  Te Mentiría",
+    artist: "Gian Marco",
+    category: "baladas",
+    src: "/music/baladas/Gian Marco - Te Mentiría.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 223,
+    title: "Gianmarco  -  Sentirme Vivo",
+    artist: "Gianmarco",
+    category: "baladas",
+    src: "/music/baladas/Gianmarco - Sentirme Vivo.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 224,
+    title: "Gloria Estefan  -  Hoy (Official Video)",
+    artist: "Gloria Estefan",
+    category: "baladas",
+    src: "/music/baladas/Gloria Estefan - Hoy (Official Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 225,
+    title: "Gondwana  -  Antonia (Video Oficial)",
+    artist: "Gondwana",
+    category: "baladas",
+    src: "/music/baladas/Gondwana - Antonia (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 226,
+    title: "Gondwana  -  Felicidad (Video Oficial)",
+    artist: "Gondwana",
+    category: "baladas",
+    src: "/music/baladas/Gondwana - Felicidad (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 227,
+    title: "Gondwana  -  Sentimiento Original (Video Oficial)",
+    artist: "Gondwana",
+    category: "baladas",
+    src: "/music/baladas/Gondwana - Sentimiento Original (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 228,
+    title: "Gustavo Cerati  -  Cosas Imposibles (Official Video)",
+    artist: "Gustavo Cerati",
+    category: "baladas",
+    src: "/music/baladas/Gustavo Cerati - Cosas Imposibles (Official Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 229,
+    title: "Gustavo Cerati  -  Crimen (Official VIdeo)",
+    artist: "Gustavo Cerati",
+    category: "baladas",
+    src: "/music/baladas/Gustavo Cerati - Crimen (Official VIdeo).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 230,
+    title: "Hector Montaner  -  Amor Del Bueno",
+    artist: "Hector Montaner",
+    category: "baladas",
+    src: "/music/baladas/Hector Montaner - Amor Del Bueno.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 231,
+    title: "Iskander  -  A Labio Dulce (Video Oficial)",
+    artist: "Iskander",
+    category: "baladas",
+    src: "/music/baladas/Iskander - A Labio Dulce (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 232,
+    title: "JARABE DE PALO  -  ＂DOS DÍAS EN LA VIDA＂",
+    artist: "JARABE DE PALO",
+    category: "baladas",
+    src: "/music/baladas/JARABE DE PALO - ＂DOS DÍAS EN LA VIDA＂.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 233,
+    title: "Javiera & Los Imposibles  -  Maldita Primavera (2da Version)",
+    artist: "Javiera & Los Imposibles",
+    category: "baladas",
+    src: "/music/baladas/Javiera & Los Imposibles - Maldita Primavera (2da Version).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 234,
+    title: "Javiera & Los Imposibles  -  No",
+    artist: "Javiera & Los Imposibles",
+    category: "baladas",
+    src: "/music/baladas/Javiera & Los Imposibles - No.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 235,
+    title: "Jerry Rivera  -  Vuela Muy Alto (Video Oficial)",
+    artist: "Jerry Rivera",
+    category: "baladas",
+    src: "/music/baladas/Jerry Rivera - Vuela Muy Alto (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 236,
+    title: "JESSE & JOY – Espacio Sideral (Video Oficial)",
+    artist: "Varios Artistas",
+    category: "baladas",
+    src: "/music/baladas/JESSE & JOY – Espacio Sideral (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 237,
+    title: "JESSE & JOY – Llegaste Tú (Video Oficial)",
+    artist: "Varios Artistas",
+    category: "baladas",
+    src: "/music/baladas/JESSE & JOY – Llegaste Tú (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 238,
+    title: "JESSE & JOY – Ya No Quiero (Video Oficial)",
+    artist: "Varios Artistas",
+    category: "baladas",
+    src: "/music/baladas/JESSE & JOY – Ya No Quiero (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 239,
+    title: "Jon Secada  -  Así",
+    artist: "Jon Secada",
+    category: "baladas",
+    src: "/music/baladas/Jon Secada - Así.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 240,
+    title: "Jorge Drexler  -  Al otro lado del rio (video clip)",
+    artist: "Jorge Drexler",
+    category: "baladas",
+    src: "/music/baladas/Jorge Drexler - Al otro lado del rio (video clip).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 241,
+    title: "Jorge Drexler  -  Todo se transforma (video clip)",
+    artist: "Jorge Drexler",
+    category: "baladas",
+    src: "/music/baladas/Jorge Drexler - Todo se transforma (video clip).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 242,
+    title: "Jorge Pardo, Mi Alma Entre Tus Manos, Festival de Viña 2005, Competencia Internacional",
+    artist: "Varios Artistas",
+    category: "baladas",
+    src: "/music/baladas/Jorge Pardo, Mi Alma Entre Tus Manos, Festival de Viña 2005, Competencia Internacional.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 243,
+    title: "Juanes  -  Es Por Ti",
+    artist: "Juanes",
+    category: "baladas",
+    src: "/music/baladas/Juanes - Es Por Ti.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 244,
+    title: "Juanes  -  Me Enamora (Official Music Video)",
+    artist: "Juanes",
+    category: "baladas",
+    src: "/music/baladas/Juanes - Me Enamora (Official Music Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 245,
+    title: "Juanes  -  Nada Valgo Sin Tu Amor",
+    artist: "Juanes",
+    category: "baladas",
+    src: "/music/baladas/Juanes - Nada Valgo Sin Tu Amor.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 246,
+    title: "Juanes  -  Para Tu Amor",
+    artist: "Juanes",
+    category: "baladas",
+    src: "/music/baladas/Juanes - Para Tu Amor.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 247,
+    title: "Julieta Venegas  -  Me Voy (Video Stereo)",
+    artist: "Julieta Venegas",
+    category: "baladas",
+    src: "/music/baladas/Julieta Venegas - Me Voy (Video Stereo).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 248,
+    title: "Julieta Venegas  -  Primer Dia (Video)",
+    artist: "Julieta Venegas",
+    category: "baladas",
+    src: "/music/baladas/Julieta Venegas - Primer Dia (Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 249,
+    title: "Kalimba  -  Duele (Crazy)",
+    artist: "Kalimba",
+    category: "baladas",
+    src: "/music/baladas/Kalimba - Duele (Crazy).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 250,
+    title: "Kalimba  -  No Me Quiero Enamorar",
+    artist: "Kalimba",
+    category: "baladas",
+    src: "/music/baladas/Kalimba - No Me Quiero Enamorar.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 251,
+    title: "Kalimba  -  Se Te Olvido",
+    artist: "Kalimba",
+    category: "baladas",
+    src: "/music/baladas/Kalimba - Se Te Olvido.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 252,
+    title: "Kany García  -  Esta Soledad (Video Oficial)",
+    artist: "Kany García",
+    category: "baladas",
+    src: "/music/baladas/Kany García - Esta Soledad (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 253,
+    title: "Kany García  -  Hoy Ya Me Voy (Video)",
+    artist: "Kany García",
+    category: "baladas",
+    src: "/music/baladas/Kany García - Hoy Ya Me Voy (Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 254,
+    title: "Kany García  -  Para Volver a Amar (Video Oficial)",
+    artist: "Kany García",
+    category: "baladas",
+    src: "/music/baladas/Kany García - Para Volver a Amar (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 255,
+    title: "Kevin Johansen  -  Anoche Soñé Contigo (Official Video)",
+    artist: "Kevin Johansen",
+    category: "baladas",
+    src: "/music/baladas/Kevin Johansen - Anoche Soñé Contigo (Official Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 256,
+    title: "Kevin Johansen  -  Desde Que Te Perdí (Official Video)",
+    artist: "Kevin Johansen",
+    category: "baladas",
+    src: "/music/baladas/Kevin Johansen - Desde Que Te Perdí (Official Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 257,
+    title: "Kudai  -  Ya Nada Queda",
+    artist: "Kudai",
+    category: "baladas",
+    src: "/music/baladas/Kudai - Ya Nada Queda.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 258,
+    title: "La 5a Estación  -  Que Te Quería",
+    artist: "La 5a Estación",
+    category: "baladas",
+    src: "/music/baladas/La 5a Estación - Que Te Quería.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 259,
+    title: "La Ley  -  Intenta  (Video Oficial)",
+    artist: "La Ley",
+    category: "baladas",
+    src: "/music/baladas/La Ley - Intenta  (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 260,
+    title: "La Ley  -  Mentira (Video Oficial)",
+    artist: "La Ley",
+    category: "baladas",
+    src: "/music/baladas/La Ley - Mentira (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 261,
+    title: "La Mosca Tse - Tse  -  Te Quiero Comer La Boca",
+    artist: "La Mosca Tse-Tse",
+    category: "baladas",
+    src: "/music/baladas/La Mosca Tse-Tse - Te Quiero Comer La Boca.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 262,
+    title: "La Oreja de Van Gogh  -  La Playa (Official Video)",
+    artist: "La Oreja de Van Gogh",
+    category: "baladas",
+    src: "/music/baladas/La Oreja de Van Gogh - La Playa (Official Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 263,
+    title: "La Oreja de Van Gogh  -  Paris (Official Video)",
+    artist: "La Oreja de Van Gogh",
+    category: "baladas",
+    src: "/music/baladas/La Oreja de Van Gogh - Paris (Official Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 264,
+    title: "La Oreja de Van Gogh  -  Rosas (Vídeo Oficial)",
+    artist: "La Oreja de Van Gogh",
+    category: "baladas",
+    src: "/music/baladas/La Oreja de Van Gogh - Rosas (Vídeo Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 265,
+    title: "La Quinta Estación  -  Recuerdame ft. Marc Anthony",
+    artist: "La Quinta Estación",
+    category: "baladas",
+    src: "/music/baladas/La Quinta Estación - Recuerdame ft. Marc Anthony.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 266,
+    title: "La Secta  -  La Locura Automática",
+    artist: "La Secta",
+    category: "baladas",
+    src: "/music/baladas/La Secta - La Locura Automática.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 267,
+    title: "Laura Pausini  -  En Cambio No (Official Music Video)",
+    artist: "Laura Pausini",
+    category: "baladas",
+    src: "/music/baladas/Laura Pausini - En Cambio No (Official Music Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 268,
+    title: "Laura Pausini  -  Entre Tu Y Mil Mares (Official Video)",
+    artist: "Laura Pausini",
+    category: "baladas",
+    src: "/music/baladas/Laura Pausini - Entre Tu Y Mil Mares (Official Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 269,
+    title: "Laura Pausini  -  Víveme (Official Video)",
+    artist: "Laura Pausini",
+    category: "baladas",
+    src: "/music/baladas/Laura Pausini - Víveme (Official Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 270,
+    title: "Lena  -  Tu Corazon [duo con Alejandro Sanz] (Official Music Video)",
+    artist: "Lena",
+    category: "baladas",
+    src: "/music/baladas/Lena - Tu Corazon [duo con Alejandro Sanz] (Official Music Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 271,
+    title: "LIBIDO  -  No Será Lo Mismo Sin Ti (Video Oficial)",
+    artist: "LIBIDO",
+    category: "baladas",
+    src: "/music/baladas/LIBIDO - No Será Lo Mismo Sin Ti (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 272,
+    title: "Lorca  -  Bésame En La Boca",
+    artist: "Lorca",
+    category: "baladas",
+    src: "/music/baladas/Lorca - Bésame En La Boca.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 273,
+    title: "Lucybell, Milagro, Festival de Viña 2005",
+    artist: "Varios Artistas",
+    category: "baladas",
+    src: "/music/baladas/Lucybell, Milagro, Festival de Viña 2005.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 274,
+    title: "LUIS ENRIQUE  -  Yo No Se Mañana (Video Oficial)",
+    artist: "LUIS ENRIQUE",
+    category: "baladas",
+    src: "/music/baladas/LUIS ENRIQUE - Yo No Se Mañana (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 275,
+    title: "Luis Fonsi  -  Imaginame sin ti [Music Video]",
+    artist: "Luis Fonsi",
+    category: "baladas",
+    src: "/music/baladas/Luis Fonsi - Imaginame sin ti [Music Video].mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 276,
+    title: "Luis Fonsi  -  No Me Doy Por Vencido",
+    artist: "Luis Fonsi",
+    category: "baladas",
+    src: "/music/baladas/Luis Fonsi - No Me Doy Por Vencido.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 277,
+    title: "Luis Fonsi  -  ¿Quién te dijo eso？ [Music Video]",
+    artist: "Luis Fonsi",
+    category: "baladas",
+    src: "/music/baladas/Luis Fonsi - ¿Quién te dijo eso？ [Music Video].mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 278,
+    title: "Luis Miguel  -  Amarte Es Un Placer (Video Oficial)",
+    artist: "Luis Miguel",
+    category: "baladas",
+    src: "/music/baladas/Luis Miguel - Amarte Es Un Placer (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 279,
+    title: "Luis Miguel  -  ＂Amor, Amor, Amor＂ (Video Oficial)",
+    artist: "Luis Miguel",
+    category: "baladas",
+    src: "/music/baladas/Luis Miguel - ＂Amor, Amor, Amor＂ (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 280,
+    title: "Luis Miguel  -  ＂Si Tu Te Atreves＂ (Video Oficial)",
+    artist: "Luis Miguel",
+    category: "baladas",
+    src: "/music/baladas/Luis Miguel - ＂Si Tu Te Atreves＂ (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 281,
+    title: "Makano  -  Dejame Entrar [Video Oficial]",
+    artist: "Makano",
+    category: "baladas",
+    src: "/music/baladas/Makano - Dejame Entrar [Video Oficial].mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 282,
+    title: "Maldita Timidez",
+    artist: "Varios Artistas",
+    category: "baladas",
+    src: "/music/baladas/Maldita Timidez.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 283,
+    title: "Manu Chao  -  Me Gustas Tu (Official Music Video)",
+    artist: "Manu Chao",
+    category: "baladas",
+    src: "/music/baladas/Manu Chao - Me Gustas Tu (Official Music Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 284,
+    title: "Maná  -  Bendita Tu Luz (Video Oficial)",
+    artist: "Maná",
+    category: "baladas",
+    src: "/music/baladas/Maná - Bendita Tu Luz (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 285,
+    title: "Maná  -  Eres Mi Religión (Video Oficial)",
+    artist: "Maná",
+    category: "baladas",
+    src: "/music/baladas/Maná - Eres Mi Religión (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 286,
+    title: "Marc Anthony  -  Ahora Quien (Salsa Version)",
+    artist: "Marc Anthony",
+    category: "baladas",
+    src: "/music/baladas/Marc Anthony - Ahora Quien (Salsa Version).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 287,
+    title: "Marcela Morelo  -  Tormento de Amor (Official Video)",
+    artist: "Marcela Morelo",
+    category: "baladas",
+    src: "/music/baladas/Marcela Morelo - Tormento de Amor (Official Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 288,
+    title: "Maria Bestar  -  Pensando en ti",
+    artist: "Maria Bestar",
+    category: "baladas",
+    src: "/music/baladas/Maria Bestar - Pensando en ti.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 289,
+    title: "MDO  -  Te Quise Olvidar (Video Oficial)",
+    artist: "MDO",
+    category: "baladas",
+    src: "/music/baladas/MDO - Te Quise Olvidar (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 290,
+    title: "Miguel Bose  -  Morenamia (video clip)",
+    artist: "Miguel Bose",
+    category: "baladas",
+    src: "/music/baladas/Miguel Bose - Morenamia (video clip).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 291,
+    title: "Miranda!  -  Enamorada",
+    artist: "Miranda!",
+    category: "baladas",
+    src: "/music/baladas/Miranda! - Enamorada.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 292,
+    title: "Moderatto  -  Mil Demonios",
+    artist: "Moderatto",
+    category: "baladas",
+    src: "/music/baladas/Moderatto - Mil Demonios.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 293,
+    title: "Moderatto  -  No Hay Otra Manera",
+    artist: "Moderatto",
+    category: "baladas",
+    src: "/music/baladas/Moderatto - No Hay Otra Manera.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 294,
+    title: "Natalino  -  Desde que te vi",
+    artist: "Natalino",
+    category: "baladas",
+    src: "/music/baladas/Natalino - Desde que te vi.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 295,
+    title: "Natasha Dueñas  -  Lagrimas",
+    artist: "Natasha Dueñas",
+    category: "baladas",
+    src: "/music/baladas/Natasha Dueñas - Lagrimas.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 296,
+    title: "Nelly Furtado  -  Manos Al Aire",
+    artist: "Nelly Furtado",
+    category: "baladas",
+    src: "/music/baladas/Nelly Furtado - Manos Al Aire.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 297,
+    title: "Nigga  -  Te Quiero (Video)",
+    artist: "Nigga",
+    category: "baladas",
+    src: "/music/baladas/Nigga - Te Quiero (Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 298,
+    title: "Obie Bermudez  -  Antes",
+    artist: "Obie Bermudez",
+    category: "baladas",
+    src: "/music/baladas/Obie Bermudez - Antes.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 299,
+    title: "Obie Bermudez  -  Me Canse De Ti",
+    artist: "Obie Bermudez",
+    category: "baladas",
+    src: "/music/baladas/Obie Bermudez - Me Canse De Ti.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 300,
+    title: "Olga Tañon  -  Como Olvidar (Official Music Video)",
+    artist: "Olga Tañon",
+    category: "baladas",
+    src: "/music/baladas/Olga Tañon - Como Olvidar (Official Music Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 301,
+    title: "Paolo Ragone  -  Bendita Vida (videoclip)",
+    artist: "Paolo Ragone",
+    category: "baladas",
+    src: "/music/baladas/Paolo Ragone - Bendita Vida (videoclip).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 302,
+    title: "Pastora Soler  -  Bendita locura (Video clip)",
+    artist: "Pastora Soler",
+    category: "baladas",
+    src: "/music/baladas/Pastora Soler - Bendita locura (Video clip).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 303,
+    title: "Patricia Manterola  -  Si Te Besara (Video  -  Album Version)",
+    artist: "Patricia Manterola",
+    category: "baladas",
+    src: "/music/baladas/Patricia Manterola - Si Te Besara (Video - Album Version).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 304,
+    title: "Paulina Rubio  -  El Último Adiós",
+    artist: "Paulina Rubio",
+    category: "baladas",
+    src: "/music/baladas/Paulina Rubio - El Último Adiós.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 305,
+    title: "Paulina Rubio  -  Lo Hare Por Ti",
+    artist: "Paulina Rubio",
+    category: "baladas",
+    src: "/music/baladas/Paulina Rubio - Lo Hare Por Ti.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 306,
+    title: "Paulina Rubio  -  Ni Una Sola Palabra",
+    artist: "Paulina Rubio",
+    category: "baladas",
+    src: "/music/baladas/Paulina Rubio - Ni Una Sola Palabra.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 307,
+    title: "Pedro Suarez Vertiz  -  Alguien que bese como tú (Video Oficial)",
+    artist: "Pedro Suarez Vertiz",
+    category: "baladas",
+    src: "/music/baladas/Pedro Suarez Vertiz - Alguien que bese como tú (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 308,
+    title: "Playa Limbo  -  El Eco De Tu Voz (Video)",
+    artist: "Playa Limbo",
+    category: "baladas",
+    src: "/music/baladas/Playa Limbo - El Eco De Tu Voz (Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 309,
+    title: "Playa Limbo  -  El Tiempo de Ti (Video Clip)",
+    artist: "Playa Limbo",
+    category: "baladas",
+    src: "/music/baladas/Playa Limbo - El Tiempo de Ti (Video Clip).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 310,
+    title: "Polo Montanez  -  Un monton de Estrellas [Official Music Video]",
+    artist: "Polo Montanez",
+    category: "baladas",
+    src: "/music/baladas/Polo Montanez - Un monton de Estrellas [Official Music Video].mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 311,
+    title: "Presuntos Implicados  -  Esperare",
+    artist: "Presuntos Implicados",
+    category: "baladas",
+    src: "/music/baladas/Presuntos Implicados - Esperare.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 312,
+    title: "Presuntos Implicados  -  Gente",
+    artist: "Presuntos Implicados",
+    category: "baladas",
+    src: "/music/baladas/Presuntos Implicados - Gente.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 313,
+    title: "Presuntos Implicados  -  Llovio",
+    artist: "Presuntos Implicados",
+    category: "baladas",
+    src: "/music/baladas/Presuntos Implicados - Llovio.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 314,
+    title: "RBD  -  Sálvame",
+    artist: "RBD",
+    category: "baladas",
+    src: "/music/baladas/RBD - Sálvame.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 315,
+    title: "Reik  -  Noviembre Sin Ti (Video)",
+    artist: "Reik",
+    category: "baladas",
+    src: "/music/baladas/Reik - Noviembre Sin Ti (Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 316,
+    title: "Reik  -  Yo Quisiera (Video)",
+    artist: "Reik",
+    category: "baladas",
+    src: "/music/baladas/Reik - Yo Quisiera (Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 317,
+    title: "Reyli Barba  -  Amor del Bueno (Video)",
+    artist: "Reyli Barba",
+    category: "baladas",
+    src: "/music/baladas/Reyli Barba - Amor del Bueno (Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 318,
+    title: "Ricardo Arjona  -  Cuándo (Video)",
+    artist: "Ricardo Arjona",
+    category: "baladas",
+    src: "/music/baladas/Ricardo Arjona - Cuándo (Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 319,
+    title: "Ricardo Montaner  -  Bésame (Video Oficial)",
+    artist: "Ricardo Montaner",
+    category: "baladas",
+    src: "/music/baladas/Ricardo Montaner - Bésame (Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 320,
+    title: "Ricky Martin  -  Lo Mejor de Mi Vida Eres Tú (Official Videoclip)",
+    artist: "Ricky Martin",
+    category: "baladas",
+    src: "/music/baladas/Ricky Martin - Lo Mejor de Mi Vida Eres Tú (Official Videoclip).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 321,
+    title: "Ricky Martin  -  Tal Vez (Official Video)",
+    artist: "Ricky Martin",
+    category: "baladas",
+    src: "/music/baladas/Ricky Martin - Tal Vez (Official Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 322,
+    title: "Ricky Martin  -  Tu Recuerdo (MTV Unplugged) ft. Chambao, Tommy Torres",
+    artist: "Ricky Martin",
+    category: "baladas",
+    src: "/music/baladas/Ricky Martin - Tu Recuerdo (MTV Unplugged) ft. Chambao, Tommy Torres.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 323,
+    title: "RKM & Ken - Y  -  Te Regalo Amores ft. Ivy Queen",
+    artist: "RKM & Ken-Y",
+    category: "baladas",
+    src: "/music/baladas/RKM & Ken-Y - Te Regalo Amores ft. Ivy Queen.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 324,
+    title: "Shakira  -  Día de Enero (Official HD Video)",
+    artist: "Shakira",
+    category: "baladas",
+    src: "/music/baladas/Shakira - Día de Enero (Official HD Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 325,
+    title: "Shakira  -  No (Official HD Video)",
+    artist: "Shakira",
+    category: "baladas",
+    src: "/music/baladas/Shakira - No (Official HD Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 326,
+    title: "Shakira  -  Que Me Quedes Tú (Official HD Video)",
+    artist: "Shakira",
+    category: "baladas",
+    src: "/music/baladas/Shakira - Que Me Quedes Tú (Official HD Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 327,
+    title: "Si Me Ves Llorar, David Pabón  -   Video Letra",
+    artist: "Si Me Ves Llorar, David Pabón",
+    category: "baladas",
+    src: "/music/baladas/Si Me Ves Llorar, David Pabón -  Video Letra.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 328,
+    title: "Sin Bandera  -  Entra En Mi Vida (Official Video)",
+    artist: "Sin Bandera",
+    category: "baladas",
+    src: "/music/baladas/Sin Bandera - Entra En Mi Vida (Official Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 329,
+    title: "Sin Bandera  -  Kilometros",
+    artist: "Sin Bandera",
+    category: "baladas",
+    src: "/music/baladas/Sin Bandera - Kilometros.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 330,
+    title: "Sin Bandera  -  Mientes Tan Bien",
+    artist: "Sin Bandera",
+    category: "baladas",
+    src: "/music/baladas/Sin Bandera - Mientes Tan Bien.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 331,
+    title: "Sin Bandera  -  Que Lloro (Video)",
+    artist: "Sin Bandera",
+    category: "baladas",
+    src: "/music/baladas/Sin Bandera - Que Lloro (Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 332,
+    title: "Sin Bandera  -  Será",
+    artist: "Sin Bandera",
+    category: "baladas",
+    src: "/music/baladas/Sin Bandera - Será.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 333,
+    title: "Son By Four  -  A Puro Dolor (Video)",
+    artist: "Son By Four",
+    category: "baladas",
+    src: "/music/baladas/Son By Four - A Puro Dolor (Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 334,
+    title: "Thalia  -  No Me Enseñaste (Official Video)",
+    artist: "Thalia",
+    category: "baladas",
+    src: "/music/baladas/Thalia - No Me Enseñaste (Official Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 335,
+    title: "Thalia  -  Regresa A Mi",
+    artist: "Thalia",
+    category: "baladas",
+    src: "/music/baladas/Thalia - Regresa A Mi.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 336,
+    title: "Tito ＂El Bambino＂ El Patrón  -  El Amor (Official video)",
+    artist: "Tito ＂El Bambino＂ El Patrón",
+    category: "baladas",
+    src: "/music/baladas/Tito ＂El Bambino＂ El Patrón - El Amor (Official video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 337,
+    title: "Tiziano Ferro  -  Alucinado (Official Video)",
+    artist: "Tiziano Ferro",
+    category: "baladas",
+    src: "/music/baladas/Tiziano Ferro - Alucinado (Official Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 338,
+    title: "Tommy Torres  -  Como Olvidar",
+    artist: "Tommy Torres",
+    category: "baladas",
+    src: "/music/baladas/Tommy Torres - Como Olvidar.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 339,
+    title: "Tony Dize  -  El Doctorado [Official Video]",
+    artist: "Tony Dize",
+    category: "baladas",
+    src: "/music/baladas/Tony Dize - El Doctorado [Official Video].mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 340,
+    title: "Tony Dize  -  Solos ft. Plan B [Official Video]",
+    artist: "Tony Dize",
+    category: "baladas",
+    src: "/music/baladas/Tony Dize - Solos ft. Plan B [Official Video].mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 341,
+    title: "Un NUEVO Amor ⧸ Mori 🥰  -  Tranzas [Video Oficial]",
+    artist: "Un NUEVO Amor ⧸ Mori 🥰",
+    category: "baladas",
+    src: "/music/baladas/Un NUEVO Amor ⧸ Mori 🥰 - Tranzas [Video Oficial].mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 342,
+    title: "Vicentico  -  Algo Contigo (Official Video)",
+    artist: "Vicentico",
+    category: "baladas",
+    src: "/music/baladas/Vicentico - Algo Contigo (Official Video).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 343,
+    title: "Víctor Manuelle  -  Tengo Ganas",
+    artist: "Víctor Manuelle",
+    category: "baladas",
+    src: "/music/baladas/Víctor Manuelle - Tengo Ganas.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 344,
+    title: "Zen  -  Quédate (Music Video Oficial)",
+    artist: "Zen",
+    category: "baladas",
+    src: "/music/baladas/Zen - Quédate (Music Video Oficial).mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 345,
+    title: "Zoe (Mexican Group)  -  Nada",
+    artist: "Zoe (Mexican Group)",
+    category: "baladas",
+    src: "/music/baladas/Zoe (Mexican Group) - Nada.mp3",
+    cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
+  },
+  {
+    id: 346,
+    title: "＊NSYNC  -  This I Promise You (Spanish Version  -  Video Oficial)",
+    artist: "＊NSYNC",
+    category: "baladas",
+    src: "/music/baladas/＊NSYNC - This I Promise You (Spanish Version - Video Oficial).mp3",
     cover: "https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=300&h=300&fit=crop"
   },
 ];

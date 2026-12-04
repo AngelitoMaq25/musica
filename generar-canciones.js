@@ -4,7 +4,7 @@ import path from 'path';
 
 // Función para limpiar los nombres de archivo
 const formatearNombre = (nombreArchivo) => {
-  let nombre = nombreArchivo.replace(/\.(mp3|m4a)$/i, ''); // Quita .mp3 o .m4a
+  let nombre = nombreArchivo.replace(/\.(mp3|m4a)$/i, '');
   nombre = nombre.replace(/_/g, ' ').replace(/-/g, ' - ');
   return nombre.charAt(0).toUpperCase() + nombre.slice(1);
 };
@@ -22,13 +22,15 @@ resultado += 'export const categories = [\n';
 resultado += '  { id: \'all\', name: \'Todas\' },\n';
 resultado += '  { id: \'cumbia\', name: \'Cumbia Peruana\' },\n';
 resultado += '  { id: \'navidad\', name: \'Navidad\' },\n';
+resultado += '  { id: \'baladas\', name: \'Baladas\' },\n'; // <-- NUEVA CATEGORÍA
 resultado += '];\n\n';
 
 resultado += 'export const songs = [\n';
 
 const carpetas = [
   { nombre: 'CumbiaPeruana', categoria: 'cumbia' },
-  { nombre: 'navidad', categoria: 'navidad' }
+  { nombre: 'navidad', categoria: 'navidad' },
+  { nombre: 'baladas', categoria: 'baladas' } // <-- NUEVA CARPETA
 ];
 
 carpetas.forEach(({ nombre, categoria }) => {
@@ -53,6 +55,8 @@ carpetas.forEach(({ nombre, categoria }) => {
         idCounter++;
       }
     });
+  } else {
+    console.log(`⚠️ Omitiendo carpeta no encontrada: ${rutaCarpeta}`);
   }
 });
 
