@@ -19,17 +19,15 @@ class YouTubeErrorBoundary extends React.Component {
     return { hasError: true };
   }
   componentDidCatch(error, errorInfo) {
-    // Silenciamos el error en consola para no ensuciar el desarrollo
+    // Silencioso
   }
   render() {
-    if (this.state.hasError) {
-      return null;
-    }
+    if (this.state.hasError) return null;
     return this.props.children;
   }
 }
 
-// Componente de YouTube modificado para no usar display: none
+// Componente de YouTube (Invisible pero presente)
 const YouTubePlayer = ({ videoId, isPlaying, onReady, onEnded, volume }) => {
   const playerRef = useRef(null);
 
@@ -41,9 +39,7 @@ const YouTubePlayer = ({ videoId, isPlaying, onReady, onEnded, volume }) => {
         } else {
           playerRef.current.internalPlayer.pauseVideo();
         }
-      } catch (error) {
-        // Ignorar errores si el reproductor aún no está listo
-      }
+      } catch (error) {}
     }
   }, [isPlaying]);
 
@@ -56,7 +52,7 @@ const YouTubePlayer = ({ videoId, isPlaying, onReady, onEnded, volume }) => {
   }, [volume]);
 
   const opts = {
-    height: '1', // Tamaño mínimo en lugar de 0
+    height: '1',
     width: '1',
     playerVars: {
       autoplay: 0,
@@ -64,11 +60,12 @@ const YouTubePlayer = ({ videoId, isPlaying, onReady, onEnded, volume }) => {
       disablekb: 1,
       fs: 0,
       modestbranding: 1,
-      origin: window.location.origin,
+      origin: window.location.origin, // Esencial para producción
+      rel: 0,
     },
   };
 
-  // Oculto pero presente en el DOM para que Chrome no bloquee el audio
+  // Oculto con opacidad para que Chrome no bloquee el audio
   const hiddenStyle = {
     position: 'absolute',
     width: '1px',
@@ -144,7 +141,6 @@ function App() {
         
         hls.on(Hls.Events.ERROR, (_, data) => {
           if (data.fatal) {
-            console.error("Error HLS Fatal:", { radio: currentSong.name, url: src, type: type, error: data });
             if (data.type === Hls.ErrorTypes.NETWORK_ERROR) hls.startLoad();
             else if (data.type === Hls.ErrorTypes.MEDIA_ERROR) hls.recoverMediaError();
             else {
@@ -182,8 +178,7 @@ function App() {
       const startPlayback = () => {
         audio.play().catch((err) => {
           if (err.name !== 'AbortError') {
-            console.warn('Error al iniciar reproducción:', err);
-            setAudioError('No se pudo iniciar el audio. Enlace caído o formato no soportado.');
+            setAudioError('No se pudo iniciar el audio.');
             setIsPlaying(false);
           }
         });
@@ -216,7 +211,6 @@ function App() {
 
   const handleAudioError = () => {
     if (currentSong?.ytId) return; 
-    console.error("Audio Error Nativo:", { radio: currentSong?.name, url: currentSong?.src, error: audioRef.current?.error });
     setAudioError('Enlace no disponible o formato no compatible.');
     setIsPlaying(false);
   };

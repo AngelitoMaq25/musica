@@ -4,26 +4,38 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Perú Player — Tu reproductor de música peruana. Cumbia, baladas, reggaetón y radios en vivo." />
+    <meta name="description" content="Perú Player — Tu reproductor de música peruana. Cumbia, baladas, reggaeton y radios en vivo." />
     <meta name="theme-color" content="#0b0c10" />
     <title>Perú Player — Música Peruana en Vivo</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-    <!-- INICIO DEL SILENCIADOR DE ERRORES DE YOUTUBE (Solo afecta a la consola) -->
+    <!-- INICIO DEL SILENCIADOR DE ERRORES DE TERCEROS (YouTube / Chrome) -->
     <script>
       const originalError = console.error;
       const originalWarn = console.warn;
 
       const silenciar = (args) => {
-        const mensaje = args[0]?.toString() || '';
+        // Unimos todos los argumentos en un solo string para buscar coincidencias
+        const mensaje = args.map(arg => {
+          if (typeof arg === 'string') return arg;
+          if (arg instanceof Error) return arg.message;
+          try { return JSON.stringify(arg); } catch(e) { return ''; }
+        }).join(' ');
+
         if (
           mensaje.includes('postMessage') || 
           mensaje.includes("reading 'src'") || 
-          mensaje.includes('powerPreference')
+          mensaje.includes('powerPreference') ||
+          mensaje.includes('Permissions-Policy') ||
+          mensaje.includes('attribution-reporting') ||
+          mensaje.includes('private-aggregation') ||
+          mensaje.includes('join-ad-interest-group') ||
+          mensaje.includes('run-ad-auction') ||
+          mensaje.includes('browsing-topics')
         ) {
-          return true; // Ignorar
+          return true; // Ignorar este mensaje
         }
         return false;
       };
