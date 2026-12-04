@@ -252,10 +252,19 @@ function App() {
                 className={`radio-card ${currentSong?.id === radio.id ? 'playing' : ''}`}
                 onClick={() => playRadio(radio)}
               >
-                <Radio size={32} />
-                <h3>{radio.name}</h3>
-                <p>{radio.frequency || 'En Vivo'}</p>
-                {currentSong?.id === radio.id && isPlaying && <span className="live-indicator">● EN VIVO</span>}
+                <div className="radio-icon-wrapper">
+                  <Radio size={28} />
+                </div>
+                
+                <div className="radio-info">
+                  <h3>{radio.name}</h3>
+                  <p>{radio.frequency || 'En Vivo'}</p>
+                </div>
+
+                <div className="live-badge">
+                  <span className="live-dot"></span>
+                  En Vivo
+                </div>
               </div>
             ))}
           </div>
