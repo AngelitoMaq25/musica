@@ -5,89 +5,8 @@ import {
   Volume2, Radio, Music, ListMusic, AlertCircle
 } from 'lucide-react';
 import Hls from 'hls.js';
-import YouTube from 'react-youtube';
 import { songs, categories, radios } from './data/musicData';
 import './App.css';
-
-// ErrorBoundary para evitar que errores internos de YouTube rompan la app
-class YouTubeErrorBoundary extends React.Component {
-  constructor(props) {
-    super(props);
-    this.state = { hasError: false };
-  }
-  static getDerivedStateFromError(error) {
-    return { hasError: true };
-  }
-  componentDidCatch(error, errorInfo) {
-    // Silencioso
-  }
-  render() {
-    if (this.state.hasError) return null;
-    return this.props.children;
-  }
-}
-
-// Componente de YouTube (Invisible pero presente)
-const YouTubePlayer = ({ videoId, isPlaying, onReady, onEnded, volume }) => {
-  const playerRef = useRef(null);
-
-  useEffect(() => {
-    if (playerRef.current?.internalPlayer) {
-      try {
-        if (isPlaying) {
-          playerRef.current.internalPlayer.playVideo();
-        } else {
-          playerRef.current.internalPlayer.pauseVideo();
-        }
-      } catch (error) {}
-    }
-  }, [isPlaying]);
-
-  useEffect(() => {
-    if (playerRef.current?.internalPlayer) {
-      try {
-        playerRef.current.internalPlayer.setVolume(volume * 100);
-      } catch (error) {}
-    }
-  }, [volume]);
-
-  const opts = {
-    height: '1',
-    width: '1',
-    playerVars: {
-      autoplay: 0,
-      controls: 0,
-      disablekb: 1,
-      fs: 0,
-      modestbranding: 1,
-      origin: window.location.origin, // Esencial para producción
-      rel: 0,
-    },
-  };
-
-  // Oculto con opacidad para que Chrome no bloquee el audio
-  const hiddenStyle = {
-    position: 'absolute',
-    width: '1px',
-    height: '1px',
-    opacity: 0,
-    pointerEvents: 'none',
-    zIndex: -1,
-    overflow: 'hidden'
-  };
-
-  return (
-    <div style={hiddenStyle}>
-      <YouTube
-        videoId={videoId}
-        opts={opts}
-        onReady={onReady}
-        onEnd={onEnded}
-        ref={playerRef}
-      />
-    </div>
-  );
-};
 
 function App() {
   const [activeTab, setActiveTab] = useState('songs');
@@ -104,13 +23,12 @@ function App() {
 
   const audioRef = useRef(null);
   const hlsRef = useRef(null);
-  const ytPlayerRef = useRef(null);
 
   const filteredSongs = currentCategory === 'all'
     ? songs
     : songs.filter(s => s.category === currentCategory);
 
-  // MOTOR DE REPRODUCCIÓN NATIVO (MP3 y Radios)
+  // MOTOR DE REPRODUCCIÓN (MP3 y Radios)
   useEffect(() => {
     const audio = audioRef.current;
     if (!audio || !currentSong?.src) return;
@@ -144,7 +62,7 @@ function App() {
             if (data.type === Hls.ErrorTypes.NETWORK_ERROR) hls.startLoad();
             else if (data.type === Hls.ErrorTypes.MEDIA_ERROR) hls.recoverMediaError();
             else {
-              setAudioError('Stream HLS no disponible.');
+              setAudioError('Stream de radio no disponible.');
               setIsPlaying(false);
               hls.destroy();
             }
@@ -157,7 +75,7 @@ function App() {
         setAudioError('Navegador no soporta HLS.');
       }
     } else {
-      audio.setAttribute('type', 'audio/aac'); 
+      // Para tus archivos MP3 locales
       audio.src = src;
     }
 
@@ -169,16 +87,17 @@ function App() {
     };
   }, [currentSong]);
 
-  // CONTROL PLAY/PAUSE NATIVO
+  // CONTROL PLAY/PAUSE
   useEffect(() => {
     const audio = audioRef.current;
-    if (!audio || !currentSong || currentSong.ytId) return;
+    if (!audio || !currentSong) return;
 
     if (isPlaying) {
       const startPlayback = () => {
         audio.play().catch((err) => {
           if (err.name !== 'AbortError') {
-            setAudioError('No se pudo iniciar el audio.');
+            console.warn('Error al iniciar reproducción:', err);
+            setAudioError('No se pudo iniciar el audio. Revisa que el archivo exista.');
             setIsPlaying(false);
           }
         });
@@ -191,41 +110,20 @@ function App() {
     }
   }, [isPlaying, currentSong]);
 
-  // CONTROL PARA YOUTUBE
-  useEffect(() => {
-    if (currentSong?.ytId) {
-      try {
-        if (isPlaying) {
-          ytPlayerRef.current?.internalPlayer?.playVideo();
-        } else {
-          ytPlayerRef.current?.internalPlayer?.pauseVideo();
-        }
-      } catch (e) {}
-    }
-  }, [isPlaying, currentSong]);
-
-  const onYtReady = (event) => {
-    ytPlayerRef.current = event.target;
-    if (isPlaying) event.target.playVideo();
-  };
-
   const handleAudioError = () => {
-    if (currentSong?.ytId) return; 
-    setAudioError('Enlace no disponible o formato no compatible.');
+    console.error("Audio Error:", currentSong?.title, audioRef.current?.error);
+    setAudioError('Archivo no encontrado o error de lectura.');
     setIsPlaying(false);
   };
 
   useEffect(() => {
-    if (audioRef.current && !currentSong?.ytId) audioRef.current.volume = volume;
-  }, [volume, currentSong]);
+    if (audioRef.current) audioRef.current.volume = volume;
+  }, [volume]);
 
   const playSong = (song) => {
     if (currentSong?.id === song.id && !currentSong.isRadio) {
       setIsPlaying(p => !p);
       return;
-    }
-    if (audioRef.current && song.ytId) {
-      audioRef.current.pause();
     }
     setCurrentSong(song);
     setIsPlaying(true);
@@ -233,9 +131,6 @@ function App() {
 
   const playRadio = (radio) => {
     if (!radio.src) return;
-    try {
-      ytPlayerRef.current?.internalPlayer?.pauseVideo();
-    } catch (e) {}
     setCurrentSong({ ...radio, isRadio: true });
     setIsPlaying(true);
   };
@@ -269,13 +164,8 @@ function App() {
 
   const handleEnded = () => {
     if (isRepeat) {
-      if (currentSong?.ytId && ytPlayerRef.current?.internalPlayer) {
-         ytPlayerRef.current.internalPlayer.seekTo(0);
-         ytPlayerRef.current.internalPlayer.playVideo();
-      } else if (audioRef.current) {
-        audioRef.current.currentTime = 0;
-        audioRef.current.play();
-      }
+      audioRef.current.currentTime = 0;
+      audioRef.current.play();
     } else {
       nextSong();
     }
@@ -283,13 +173,8 @@ function App() {
 
   const handleSeek = (e) => {
     const time = parseFloat(e.target.value);
-    if (currentSong?.ytId && ytPlayerRef.current?.internalPlayer) {
-       ytPlayerRef.current.internalPlayer.seekTo(time);
-       setProgress(time);
-    } else if (audioRef.current) {
-      audioRef.current.currentTime = time;
-      setProgress(time);
-    }
+    audioRef.current.currentTime = time;
+    setProgress(time);
   };
 
   const formatTime = (time) => {
@@ -443,19 +328,6 @@ function App() {
           onEnded={handleEnded}
           onError={handleAudioError}
         />
-
-        {currentSong?.ytId && (
-          <YouTubeErrorBoundary>
-            <YouTubePlayer
-              key={currentSong.id}
-              videoId={currentSong.ytId}
-              isPlaying={isPlaying}
-              volume={volume}
-              onReady={onYtReady}
-              onEnded={handleEnded}
-            />
-          </YouTubeErrorBoundary>
-        )}
       </div>
     </div>
   );
