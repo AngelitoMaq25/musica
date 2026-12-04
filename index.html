@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es-PE">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Perú Player — Tu reproductor de música peruana. Cumbia, baladas, reggaetón y radios en vivo." />
+    <meta name="theme-color" content="#0b0c10" />
+    <title>Perú Player — Música Peruana en Vivo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- INICIO DEL SILENCIADOR DE ERRORES DE YOUTUBE (Solo afecta a la consola) -->
+    <script>
+      const originalError = console.error;
+      const originalWarn = console.warn;
+
+      const silenciar = (args) => {
+        const mensaje = args[0]?.toString() || '';
+        if (
+          mensaje.includes('postMessage') || 
+          mensaje.includes("reading 'src'") || 
+          mensaje.includes('powerPreference')
+        ) {
+          return true; // Ignorar
+        }
+        return false;
+      };
+
+      console.error = (...args) => {
+        if (!silenciar(args)) originalError(...args);
+      };
+
+      console.warn = (...args) => {
+        if (!silenciar(args)) originalWarn(...args);
+      };
+    </script>
+    <!-- FIN DEL SILENCIADOR -->
+
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
