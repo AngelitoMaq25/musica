@@ -420,9 +420,6 @@ body {
 }
 
 .live-badge {
-  position: absolute;
-  bottom: 1.5rem;
-  right: 1.5rem;
   display: flex;
   align-items: center;
   gap: 0.3rem;
@@ -431,14 +428,11 @@ body {
   color: var(--accent);
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  opacity: 0;
-  transform: translateY(5px);
-  transition: all var(--transition);
-}
-
-.radio-card.playing .live-badge {
+  margin-top: 1rem;
+  align-self: flex-start;
   opacity: 1;
-  transform: translateY(0);
+  transform: none;
+  transition: all var(--transition);
 }
 
 .live-dot {
